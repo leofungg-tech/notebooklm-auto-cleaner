@@ -85,5 +85,11 @@ To ensure the script is working correctly, follow these steps:
 
 4.  **Confirmation**: If your output matches the format above (citations removed, header formatted, and metadata added), the script is working perfectly!
 
+5.  ## ⚠️ Disclaimer
+
+This script is provided "as is" for educational and experimental purposes only. The author assumes no liability for any damages or unforeseen issues arising from its use.
+
+You are solely responsible for your use of this tool and for complying with the terms of service of any third-party applications, including Google NotebookLM. Use at your own risk.
+
 ## 📝 License
 Free to use and modify. Happy researching!
