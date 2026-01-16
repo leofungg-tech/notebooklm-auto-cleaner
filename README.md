@@ -85,7 +85,7 @@ To ensure the script is working correctly, follow these steps:
 
 4.  **Confirmation**: If your output matches the format above (citations removed, header formatted, and metadata added), the script is working perfectly!
 
-5.  ## ⚠️ Disclaimer
+## ⚠️ Disclaimer
 
 This script is provided "as is" for educational and experimental purposes only. The author assumes no liability for any damages or unforeseen issues arising from its use.
 
